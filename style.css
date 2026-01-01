@@ -1,0 +1,621 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  /* Primary Colors (University Brand) */
+  --color-primary: #003366;      /* Deep blue - trust, stability */
+  --color-primary-dark: #001a33; /* Darker blue */
+  --color-primary-light: #336699; /* Lighter blue */
+  --color-primary-transparent: rgba(0, 51, 102, 0.9); /* For overlays */
+  
+  /* Secondary Colors */
+  --color-secondary: #cc9900;    /* Gold - excellence, prestige */
+  --color-secondary-dark: #997300;
+  --color-secondary-light: #ffcc00;
+  
+  /* Accent Colors */
+  --color-accent: #990033;       /* Crimson/maroon - energy, passion */
+  --color-accent-light: #cc3366;
+  --color-accent-dark: #660022;
+  
+  /* Neutral Colors */
+  --color-white: #ffffff;
+  --color-off-white: #f8f9fa;
+  --color-light-gray: #e9ecef;
+  --color-gray: #adb5bd;
+  --color-dark-gray: #495057;
+  --color-black: #212529;
+  
+  /* Text Colors */
+  --color-text-primary: #212529;   /* Main text */
+  --color-text-secondary: #495057; /* Secondary text */
+  --color-text-light: #6c757d;     /* Light text */
+  --color-text-on-dark: #ffffff;   /* Text on dark backgrounds */
+  --color-text-on-accent: #ffffff; /* Text on accent backgrounds */
+  
+  /* Background Colors */
+  --color-bg-light: #ffffff;
+  --color-bg-light-alt: #f8f9fa;   /* Alternate light background */
+  --color-bg-dark: #001a33;        /* Dark background */
+  --color-bg-blue-tint: #f0f5fa;   /* Very light blue tint */
+  --color-bg-section-alt: #f8f9fa; /* For alternating sections */
+  
+  /* Border & Divider Colors */
+  --color-border-light: #dee2e6;
+  --color-border: #ced4da;
+  --color-border-dark: #003366;
+  
+  /* Status & Alert Colors */
+  --color-success: #28a745;        /* Green - for positive actions */
+  --color-warning: #ffc107;        /* Yellow - caution/warning */
+  --color-error: #dc3545;          /* Red - errors/important alerts */
+  --color-info: #17a2b8;           /* Teal - informational */
+  
+  /* Button Colors */
+  --color-btn-primary: #003366;
+  --color-btn-primary-hover: #001a33;
+  --color-btn-secondary: #cc9900;
+  --color-btn-secondary-hover: #b38600;
+  --color-btn-accent: #990033;
+  --color-btn-accent-hover: #800029;
+  --color-btn-light: #ffffff;
+  --color-btn-light-hover: #f8f9fa;
+  
+  /* Link Colors */
+  --color-link: #0066cc;
+  --color-link-hover: #004c99;
+  --color-link-visited: #663399;
+  
+  /* Shadow Colors */
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-medium: rgba(0, 0, 0, 0.15);
+  --shadow-dark: rgba(0, 0, 0, 0.2);
+  --shadow-blue: rgba(0, 51, 102, 0.1);
+  
+  /* Overlay Colors */
+  --overlay-dark: rgba(0, 0, 0, 0.5);
+  --overlay-darker: rgba(0, 0, 0, 0.7);
+  --overlay-blue: rgba(0, 51, 102, 0.8);
+  --overlay-gold: rgba(204, 153, 0, 0.8);
+  
+  /* Card & Component Colors */
+  --color-card-bg: #ffffff;
+  --color-card-shadow: rgba(0, 0, 0, 0.08);
+  --color-card-hover: #f8f9fa;
+  
+  /* Header & Navigation Colors */
+  --color-header-bg: #003366;
+  --color-nav-link: #ffffff;
+  --color-nav-link-hover: #ffcc00;
+  --color-nav-dropdown: #ffffff;
+  --color-nav-dropdown-bg: #001a33;
+  
+  /* Footer Colors */
+  --color-footer-bg: #001a33;
+  --color-footer-text: #adb5bd;
+  --color-footer-heading: #ffffff;
+  --color-footer-link: #adb5bd;
+  --color-footer-link-hover: #ffcc00;
+  
+  /* Form Colors */
+  --color-input-border: #ced4da;
+  --color-input-border-focus: #003366;
+  --color-input-bg: #ffffff;
+  --color-input-text: #495057;
+  --color-label: #495057;
+  --color-placeholder: #6c757d;
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #003366 0%, #001a33 100%);
+  --gradient-secondary: linear-gradient(135deg, #cc9900 0%, #997300 100%);
+  --gradient-accent: linear-gradient(135deg, #990033 0%, #660022 100%);
+  --gradient-blue-gold: linear-gradient(135deg, #003366 0%, #cc9900 100%);
+  --gradient-light: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  
+  /* Transparency Levels */
+  --transparent-90: rgba(255, 255, 255, 0.9);
+  --transparent-80: rgba(255, 255, 255, 0.8);
+  --transparent-70: rgba(255, 255, 255, 0.7);
+  --transparent-10: rgba(0, 0, 0, 0.1);
+  --transparent-20: rgba(0, 0, 0, 0.2);
+  
+  /* Animation/Transition Colors */
+  --color-focus-ring: rgba(0, 102, 204, 0.5);
+}
+
+/* Dark Mode Variables (Optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-white: #121212;
+    --color-off-white: #1e1e1e;
+    --color-light-gray: #2d2d2d;
+    --color-gray: #3d3d3d;
+    --color-dark-gray: #e0e0e0;
+    --color-black: #f5f5f5;
+    
+    --color-text-primary: #f5f5f5;
+    --color-text-secondary: #e0e0e0;
+    --color-text-light: #b0b0b0;
+    
+    --color-bg-light: #121212;
+    --color-bg-light-alt: #1e1e1e;
+    --color-bg-blue-tint: #1a2b3d;
+    
+    --color-card-bg: #1e1e1e;
+    --color-card-hover: #2d2d2d;
+    
+    --color-input-border: #3d3d3d;
+    --color-input-bg: #2d2d2d;
+    --color-input-text: #e0e0e0;
+  }
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+header{
+    background: radial-gradient(rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 0.6)), url('img/jane-last-k60YOEjB75k-unsplash.jpg');
+    min-height: 100vh;
+    /* width: 100vw; */
+    overflow-x: hidden;
+    background-size: cover;
+    background-position: center bottom;
+}
+
+nav{
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 20px;
+}
+
+.logo{
+    color: var(--color-text-on-accent);
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.hamburger{
+    font-weight: bolder;
+    font-size: 30px;
+    color: white;
+    display: none;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-last{
+    color: #4a9ff5;
+    font-weight: bold;
+}
+
+.nav-links li a{
+    color: var(--color-text-on-dark);
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.nav-links li a:hover{
+    color: var(--color-primary-light);
+}
+
+.hero-btn{
+    background: var(--color-primary-light);
+    padding: 12px 20px;
+    color: var(--color-text-on-dark);
+    border: var(--color-border) 2px solid;
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #336699;
+}
+
+.hero-sec{
+    background: transparent;
+    margin-left: 15px;
+}
+
+.hero-content{
+    width: fit-content;
+    text-align: center;
+    margin: 8% auto;
+    padding-top: 100px;
+    color: var(--color-text-on-dark);
+}
+
+.hero-content h1{
+    
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-content h2{
+    font-size: 1.3rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.trust{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.35);
+    padding: 1rem 1.5rem;
+    color: var(--color-text-on-dark);
+    margin-top: 2rem;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    backdrop-filter: blur(6px);
+}
+
+.trust-item h3{
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.trust-item p{
+    opacity: 0.8;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.about{
+    max-width: 1200px;
+    margin: 50px auto;
+    background: #f8f9fb;
+    padding: 80px 20px;
+    border-radius: 20px;
+}
+
+.about h2{
+    color: #004c99;
+    margin-bottom: 20px;
+}
+
+.about p{
+    color: var(--color-bg-dark);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.about-table{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.about-table img{
+    width: 450px;
+    margin-right: 30px;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.about-table ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.about-table ul h3{
+    margin: 20px;
+    padding-right: 10px;
+}
+
+.about-table ul li{
+    margin: 10px;
+}
+
+.academics{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.academics h2{
+    color: #004c99;
+}
+
+.container{
+    margin: 50px 0;
+    text-align: center;
+}
+
+.academics-col{
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 50px;
+}
+
+.academics-col-img{
+    max-width: 450px;
+    overflow: hidden;
+    margin-right: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+   
+}
+
+.academics-col-img img{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.academics-col-text{
+    text-align: left;
+}
+
+.academics-col-text h3{
+    margin-bottom: 20px;
+}
+
+.academics-col-text ul li{
+    margin-bottom: 10px;
+}
+
+.vap{
+    background: #84aed8;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 20px 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.vap:hover{
+    background: #a2ccf7;
+}
+
+.campus-life{
+    max-width: 1200px;
+    margin: 100px auto;
+}
+
+.cl-title{
+    width: 70%;
+    margin: 50px 0;
+}
+
+.cl-title h2{
+    color: #004c99;
+    margin-bottom: 20px;
+}
+
+.cl-col{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.cl-col-img{
+    max-width: 450px;
+    height: auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.cl-col-img img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cl-col-text{
+    margin-left: 50px;
+}
+
+.cl-col-text h3{
+    margin-bottom: 20px;
+}
+
+.cl-col-text ul li{
+    margin-bottom: 10px;
+}
+
+.admissions{
+    max-width: 1200px;
+    margin: 50px auto;
+    background: linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)), url(img/shunya-koide-O_XZnnDXAjU-unsplash.jpg);
+    background-position: bottom;
+    background-size: cover;
+    padding: 80px 20px;
+    border-radius: 30px;
+    color: white;
+}
+
+.admissions-title{
+    text-align: center;
+    color: #98c6f4;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.admissions-col{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-left: 30px;
+}
+
+.admissions-card h3{
+    margin-bottom: 30px;
+}
+
+.admissions-card ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.admissions-card ol li{
+    margin: 10px;
+}
+
+.admission-btn{
+    margin-top: 20px;
+    text-align: center;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    height: 50PX;
+    background: #1e1e1e;
+}
+
+.cp{
+    font-size: 10px;
+}
+
+footer P{
+    font-size: 15px;
+    letter-spacing: 7PX;
+    color: whitesmoke;
+}
+
+@media (max-width: 768px) {
+    header{
+        min-height: 100vh;
+        min-height: 100svh;
+        width: 100%;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        text-align: center;
+        top: 80px;
+        right: 20px;
+        background: rgba(0, 0, 0, 0.75);
+        padding: 20px 20px;
+        border-radius: 14px;
+        backdrop-filter: blur(6px);
+        transition: 0.5s ease;
+    }
+
+    .nav-links li{
+        padding: 20px;
+    }
+
+    .nav-links.active{
+        display: block;
+    }
+
+    .hero-content h1{
+        font-size: 2rem;
+    }
+
+    .trust{
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+
+    .hamburger{
+        display: block;
+    }
+
+    .about-table{
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .about-table img{
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .academics{
+        text-align: center;
+    }
+
+    .academics-col{
+        flex-direction: column;
+    }
+
+    .academics-col-img{
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .academics-col-text{
+        text-align: center;
+    }
+
+    .academics-col-text .first{
+        list-style: none;
+        text-align: center;
+    }
+
+    .cl-title{
+        margin: 50px auto;
+        text-align: center;
+    }
+
+    .cl-col{
+        flex-direction: column;
+    }
+
+    .admissions-card ul{
+        flex-direction: column;
+    }
+
+    footer p{
+        letter-spacing: 0;
+    }
+    
+}
+
+@media (max-width: 450px) {
+    .about-table img{
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .academics-col-img{
+        max-width: 350px;
+        margin: auto;
+    }
+}
+
+@media (max-width: 350px) {
+    .about-table img{
+        max-width: 280px;
+        margin: auto;
+    }
+
+    .academics-col-img{
+        max-width: 280px;
+        margin: auto;
+    }
+}
